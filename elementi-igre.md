@@ -16,4 +16,7 @@
 
 6 - **ozadje** (office, bar, fancy bajta, đungla)
 
-7 - **life counter** - (nekam bo treba vtaknit še življenja, da ne bo vsakič game over takoj, ko se takne projektila ali zajebe odgovor, dunno, 7 lives?)
+7 - **life counter** - (nekam (levo spodaj na gradnike tal?) bo treba vtaknit še življenja, da ne bo vsakič game over takoj, ko se takne projektila ali zajebe odgovor, 7 lives)
+
+
+kar ostaja čist odprto za spremembe: gradniki II in ali so prehodni ali se lahko skače po njih, življenja (ali se jih lahko pobira, jih damo samo določeno število ali pa zmanjšamo težavnost overall pa bo samo en lajf), gradnik I ...
