@@ -15,3 +15,5 @@
 5 - **besedila** (del screena, kjer bo potekal dvogovor z enemies II)
 
 6 - **ozadje** (office, bar, fancy bajta, đungla)
+
+7 - **life counter** - (nekam bo treba vtaknit še življenja, da ne bo vsakič game over takoj, ko se takne projektila ali zajebe odgovor, dunno, 7 lives?)
